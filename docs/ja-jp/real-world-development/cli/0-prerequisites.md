@@ -2,7 +2,7 @@
 title: "演習 0: 前提条件"
 authors:
   - geektrainer
-lastUpdated: 2026-06-30
+lastUpdated: 2026-09-18
 ---
 
 Copilot CLI の演習を始める前に、必要な準備を整えます。Tailspin Toys リポジトリの自分用コピーを作成し、[codespace][codespaces] を立ち上げます。次の演習では、その統合ターミナルを使って Copilot CLI をインストールし、実行します。
@@ -27,6 +27,8 @@ Copilot CLI の演習を始める前に、必要な準備を整えます。Tails
 >
 > テンプレートからリポジトリを作成すると、GitHub issue のバックログが自動的に作成されます。ワークショップ全体を通してこれらの issue を使って作業するため、自分で起票する必要はありません。
 
+ワークショップテンプレートの新しいコピーを使ってください。リポジトリの指示、アプリケーションコード、テスト、`quality-checks` スキル、使用するバックログが含まれています。古いコピーを使用する場合は、必要なファイルがそろっているか、進行役に確認してください。
+
 ## Codespace を作成する
 
 次は、codespace を使ってラボの演習を進めます。
@@ -38,11 +40,22 @@ Copilot CLI の演習を始める前に、必要な準備を整えます。Tails
 
     ![「Code」ボタンを選択する](../../../_images/ex0-code-button.png)
 
-3. **Codespaces** タブを選択し、**+** ボタンを選択して新しい codespace を作成します。
+3. **Codespaces** タブを選び、**Create codespace on main** を選択します。
 
     ![新しい codespace を作成する](../../../_images/ex0-create-codespace.png)
 
 Codespace の作成には数分かかりますが、すべてのサービスを手動でインストールするよりははるかに速く完了します。その間に、次に扱う GitHub Copilot のほかの機能を確認しておくこともできます。
+
+4. Codespace のセットアップが完了するまで待ちます。テンプレートがプロジェクトの依存関係、Playwright Chromium、ローカルデータベースをインストールします。
+5. **Do you trust the authors of the files in this folder?** と表示された場合は、**Trust Folder & Continue** を選択します。
+6. リポジトリのルートでターミナルを開き、アプリケーションを起動します。
+
+   ```bash
+   npm run dev
+   ```
+
+7. Codespaces でポート `4321` が利用可能になったら、**Open in Browser** を選択し、Tailspin Toys のサイトが読み込まれることを確認します。
+8. ターミナルに戻り、<kbd>Ctrl</kbd>+<kbd>C</kbd> で開発サーバーを停止します。
 
 > [!CAUTION]
 > 後続の演習で codespace に戻ります。いまのところは、ブラウザーのタブで開いたままにしておいてください。
